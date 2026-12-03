@@ -26,7 +26,8 @@ archives contain the documentation and artwork, not the application.
 ## Getting started
 
 1. Choose **Open Capture** and select a UPF file or an extracted capture folder.
-2. Wait for the panorama to finish processing.
+2. Follow the stitching progress bar, current processing stage and elapsed time
+   while the panorama is created.
 3. Adjust **Horizon (pitch)**, **Roll**, and **Midpoint**. The grid helps you align
    the horizon.
 4. Choose **Export JPEG** to save the finished panorama.
