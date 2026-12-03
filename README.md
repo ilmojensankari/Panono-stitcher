@@ -41,6 +41,10 @@ return to them later.
 
 ## Current limitations
 
+Single-set captures labelled `UNDEFINED` are supported from version 1.0.2.
+Captures with several image sets still need a declared HDR or standard mode;
+the app reports an error when that relationship is unspecified.
+
 HDR captures that change ISO, analog gain, aperture, camera geometry or the color
 matrix between brackets are not supported yet. The app reports these captures
 instead of producing an incorrectly calibrated panorama. White-balance changes

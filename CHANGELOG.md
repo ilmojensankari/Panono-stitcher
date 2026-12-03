@@ -1,5 +1,21 @@
 # Release notes
 
+## 1.0.2 — 3 December 2026
+
+- Fixed `Unsupported imageSetUsage: UNDEFINED` for captures containing a single
+  complete image set, whether opened as a UPF archive or an extracted folder.
+- These captures now use standard stitching and display `STANDARD` in the app.
+- Captures with multiple image sets and no declared mode receive a clearer
+  error; their exposure relationship is not guessed.
+
+15,694 native regression checks pass on Apple silicon and Intel through Rosetta.
+Matching single-set test captures labelled `STANDARD` and `UNDEFINED` produce
+identical output, and archive import was checked in the app. These fixtures were
+derived from an existing capture; confirmation with the files reported in
+[issue #1](https://github.com/ilmojensankari/Panono-stitcher/issues/1) remains
+outstanding. Physical Intel hardware and macOS 14 runtime testing also remain
+outstanding.
+
 ## 1.0.1 — 3 December 2026
 
 - Added a prominent stitching progress bar with percentage, processing stage,
