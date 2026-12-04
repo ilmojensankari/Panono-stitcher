@@ -1,5 +1,12 @@
 # Release notes
 
+## 1.0.4 — 4 December 2026
+
+- Restored shadow detail in single-exposure (SDR) captures.
+- Improved camera seams, including at the top and bottom of the panorama, and
+  corrected small local offsets when the factory camera angles already fit.
+- Added support for HDR brackets captured at different ISO settings or analog gains.
+
 ## 1.0.3 — 4 December 2026
 
 - Fixed a packaging error that hid the app in the DMG. Finder now shows

@@ -48,10 +48,10 @@ Single-set captures labelled `UNDEFINED` are supported from version 1.0.2.
 Captures with several image sets still need a declared HDR or standard mode;
 the app reports an error when that relationship is unspecified.
 
-HDR captures that change ISO, analog gain, aperture, camera geometry or the color
-matrix between brackets are not supported yet. The app reports these captures
-instead of producing an incorrectly calibrated panorama. White-balance changes
-between brackets are supported.
+Version 1.0.4 supports HDR brackets captured at different ISO settings or
+analog gains. White balance can also vary between exposures. Each camera
+needs the same aperture, image dimensions, geometry, gamma and color matrix
+across the bracket.
 
 Check seams and nearby objects before using an export. Some captures can still
 show alignment or blending artifacts.
