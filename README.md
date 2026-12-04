@@ -19,6 +19,9 @@ open it, and drag **Panono Stitcher** to **Applications**. A ZIP download is als
 provided. Both formats support Apple Silicon and Intel Macs running
 **macOS 14 Sonoma or later**. See each release's notes for its testing details.
 
+If the app appears to be missing from an older DMG, download version **1.0.3 or
+later**. A packaging error hid the app in Finder; version 1.0.3 fixes this.
+
 This is the download and documentation repository for a closed-source app.
 Choose the DMG or app ZIP under **Assets**. GitHub's automatic **Source code**
 archives contain the documentation and artwork, not the application.
