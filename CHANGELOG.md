@@ -4,9 +4,6 @@
 
 - Fixed a packaging error that hid the app in the DMG. Finder now shows
   Panono Stitcher normally so it can be dragged to Applications.
-- Release checks now mount the finished DMG, verify that the app is visible,
-  and compare its contents with the verified package. The extracted ZIP is
-  checked too.
 
 Stitching behavior is unchanged from 1.0.2. If the app appears to be missing
 from an older DMG, download 1.0.3. The app and DMG are Developer ID signed and
