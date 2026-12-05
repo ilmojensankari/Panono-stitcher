@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.0.5 — 5 December 2026
+
+- Added **Auto Straighten** with Undo. It levels the panorama while keeping your midpoint and compass heading.
+- Improved alignment across camera seams, especially along doorframes, ceiling edges, railings and deck boards.
+
 ## 1.0.4 — 4 December 2026
 
 - Restored shadow detail in single-exposure (SDR) captures.

@@ -15,9 +15,9 @@ files already on your Mac and does not need a camera connection.
 ## Download and install
 
 Download the Universal DMG from [Releases](https://github.com/ilmojensankari/Panono-stitcher/releases),
-open it, and drag **Panono Stitcher** to **Applications**. A ZIP download is also
-provided. Both formats support Apple Silicon and Intel Macs running
-**macOS 14 Sonoma or later**. See each release's notes for its testing details.
+open it, and drag **Panono Stitcher** to **Applications**. The ZIP contains the
+same app. Both support Apple silicon and Intel Macs running **macOS 14 Sonoma
+or later**.
 
 This is the download and documentation repository for a closed-source app.
 Choose the DMG or app ZIP under **Assets**. GitHub's automatic **Source code**
@@ -28,13 +28,18 @@ archives contain the documentation and artwork, not the application.
 1. Choose **Open Capture** and select a UPF file or an extracted capture folder.
 2. Follow the stitching progress bar, current processing stage and elapsed time
    while the panorama is created.
-3. Adjust **Horizon (pitch)**, **Roll**, and **Midpoint**. The grid helps you align
-   the horizon.
+3. Click **Auto Straighten** under **Orientation** to level the panorama. You
+   can click **Undo** or fine-tune **Horizon (pitch)** and **Roll**. Adjust
+   **Midpoint** to choose the center.
 4. Choose **Export JPEG** to save the finished panorama.
 
 You can also use **Open Panorama** to adjust an existing equirectangular image.
-The **Compass heading** field sets the direction of the exported center; it is
-not read automatically from the camera metadata.
+Auto Straighten can use visible lines in the image. Stitching from the UPF
+also lets it use the camera’s gravity readings when available. If it can’t
+find a reliable level, it leaves your settings unchanged.
+
+Set **Compass heading** manually for the direction of the exported center.
+Auto Straighten preserves both midpoint and heading.
 
 Image processing stays on your Mac. Keep your original captures so you can
 return to them later.
