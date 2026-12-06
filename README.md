@@ -27,11 +27,16 @@ archives contain the documentation and artwork, not the application.
 
 1. Choose **Open Capture** and select a UPF file or an extracted capture folder.
 2. Follow the stitching progress bar, current processing stage and elapsed time
-   while the panorama is created.
+   while the **4K preview** is created.
 3. Click **Auto Straighten** under **Orientation** to level the panorama. You
    can click **Undo** or fine-tune **Horizon (pitch)** and **Roll**. Adjust
    **Midpoint** to choose the center.
-4. Choose **Export JPEG** to save the finished panorama.
+4. Set **Export size** to **4K**, **12K (suggested)** or **16K**, then choose
+   **Export JPEG**. The 12K (12,288 × 6,144) and 16K (16,384 × 8,192)
+   options render from the original camera images with your orientation edits.
+
+If an older stitch only offers 4K, reopen its UPF or capture folder with
+**Open Capture** to enable high-resolution export.
 
 You can also use **Open Panorama** to adjust an existing equirectangular image.
 Auto Straighten can use visible lines in the image. Stitching from the UPF

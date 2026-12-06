@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.0.6 — 6 December 2026
+
+- Export **12K or 16K** panoramas from the original capture while editing with a **4K preview**.
+- High-resolution exports have sharper detail and better alignment where ropes and other thin lines cross a seam.
+
 ## 1.0.5 — 5 December 2026
 
 - Added **Auto Straighten** with Undo. It levels the panorama while keeping your midpoint and compass heading.
