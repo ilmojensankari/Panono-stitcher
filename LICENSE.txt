@@ -8,6 +8,12 @@ This is proprietary software. No license to its source code, modified versions,
 or other derivative works is granted. Other uses require the copyright holder's
 permission, except where applicable law provides otherwise.
 
+You may not bundle, embed, or distribute Panono Stitcher, in whole or in part,
+with a commercial product or service, or use it to provide a stitching feature
+within one. This applies even if the product or service is offered free of
+charge or calls a separately installed copy of Panono Stitcher. You may use and
+sell panoramas you create from your own photographs.
+
 The application is provided “as is”, without warranties, to the extent permitted
 by applicable law. Keep independent backups of your photographs.
 
