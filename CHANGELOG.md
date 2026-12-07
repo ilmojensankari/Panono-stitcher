@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.7 — 7 December 2026
+
+- Reduced visible seams in thrown shots, especially along branches, fences and doorframes.
+- Auto Straighten levels steeply tilted, sideways and upside-down panoramas more reliably.
+- Clarified the license for paid photography and commercial software integration.
+
 ## 1.0.6 — 6 December 2026
 
 - Export **12K or 16K** panoramas from the original capture while editing with a **4K preview**.
