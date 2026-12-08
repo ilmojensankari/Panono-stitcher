@@ -49,6 +49,30 @@ Auto Straighten preserves both midpoint and heading.
 Image processing stays on your Mac. Keep your original captures so you can
 return to them later.
 
+## Templates and Batch Export
+
+Choose **Templates → Save Template…** after stitching a capture. Apply the
+template to other captures from the same camera. **Adaptive** fits each
+capture individually. **Lock layout and seams** reuses the saved alignment
+and seams for repeat shots from a fixed position.
+
+Choose **File → Batch Export…** to export selected UPFs or a folder,
+including its subfolders. Choose a destination and a size of **4K**, **12K**
+(default) or **16K**. You can apply a template and Auto Straighten each shot.
+Existing JPEGs are kept and the new file gets a numbered name.
+
+With the app in Applications, run this from the folder containing `captures`.
+
+```sh
+"/Applications/Panono Stitcher.app/Contents/Helpers/panono-stitch" batch \
+  ./captures --output ./panoramas --size 12k --auto-straighten
+```
+
+You can also pass individual UPF paths or use `--files-from captures.txt`
+with one path per line, relative to the list. Use `--template file.panotemplate`
+to apply a template and add `--template-mode locked` to lock its seams.
+Run the command with `--help` for all options.
+
 ## Current limitations
 
 Single-set captures labelled `UNDEFINED` are supported from version 1.0.2.

@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.0.8 — 8 December 2026
+
+- Save and reuse stitch templates in Adaptive mode or lock the layout and seams.
+- Batch export UPFs at 4K, 12K or 16K from the app or Terminal, with optional Auto Straighten.
+
 ## 1.0.7 — 7 December 2026
 
 - Reduced visible seams in thrown shots, especially along branches, fences and doorframes.
