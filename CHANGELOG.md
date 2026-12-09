@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.0.9 — 9 December 2026
+
+- Improved close-range stitching in the 4K preview and 12K/16K exports, especially along shelf edges, window frames and floor tiles.
+
 ## 1.0.8 — 8 December 2026
 
 - Save and reuse stitch templates in Adaptive mode or lock the layout and seams.

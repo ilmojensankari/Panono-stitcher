@@ -1,5 +1,8 @@
 Panono Stitcher — Third-party notices
 
+The local seam analysis includes CPython, NumPy, OpenCV and libjpeg-turbo.
+Their notices are bundled in Panono Stitcher.app/Contents/Resources/SeamAnalysisNotices.txt.
+
 ZIPFoundation 0.9.20
 https://github.com/weichsel/ZIPFoundation
 

@@ -38,6 +38,9 @@ archives contain the documentation and artwork, not the application.
 If an older stitch only offers 4K, reopen its UPF or capture folder with
 **Open Capture** to enable high-resolution export.
 
+To apply the improved close-range alignment to an older stitch, open its
+original UPF again.
+
 You can also use **Open Panorama** to adjust an existing equirectangular image.
 Auto Straighten can use visible lines in the image. Stitching from the UPF
 also lets it use the camera’s gravity readings when available. If it can’t
