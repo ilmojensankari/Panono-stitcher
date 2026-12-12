@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.0.10 — 12 December 2026
+
+- Faster stitching and high-resolution exports with lower memory use.
+- Better alignment of nearby objects, especially railings and floor joints.
+
 ## 1.0.9 — 9 December 2026
 
 - Improved close-range stitching in the 4K preview and 12K/16K exports, especially along shelf edges, window frames and floor tiles.
