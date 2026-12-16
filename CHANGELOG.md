@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.0.11 — 16 December 2026
+
+- Reduced visible seams and doubled edges in low-light shots and around nearby objects.
+
 ## 1.0.10 — 12 December 2026
 
 - Faster stitching and high-resolution exports with lower memory use.
