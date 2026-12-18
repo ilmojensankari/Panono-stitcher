@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.1.0 — 18 December 2026
+
+- Look around in 360° and inspect marked seams in 12K Detail.
+- Fix a seam by brushing in the camera view you prefer.
+- Improved stitching around nearby objects, door frames and floorboards.
+
 ## 1.0.11 — 16 December 2026
 
 - Reduced visible seams and doubled edges in low-light shots and around nearby objects.

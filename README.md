@@ -41,6 +41,18 @@ If an older stitch only offers 4K, reopen its UPF or capture folder with
 To apply the improved close-range alignment to an older stitch, open its
 original UPF again.
 
+## Inspect and correct seams
+
+Switch between **Flat** and **360°** to look around without changing the
+export orientation. Click a numbered seam marker or Option-click a spot
+to open **12K Detail**.
+
+Choose **Correct Seam**, click the spot and compare the camera previews.
+Select a camera and brush over the seam. Use **Auto** to erase a correction.
+Your edits carry over to 4K, 12K and 16K exports.
+
+## Orientation
+
 You can also use **Open Panorama** to adjust an existing equirectangular image.
 Auto Straighten can use visible lines in the image. Stitching from the UPF
 also lets it use the camera’s gravity readings when available. If it can’t
