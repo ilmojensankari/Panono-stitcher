@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.1.1 — 19 December 2026
+
+- Improved stitching along ceiling panels, tile edges and grout lines.
+
 ## 1.1.0 — 18 December 2026
 
 - Look around in 360° and inspect marked seams in 12K Detail.
