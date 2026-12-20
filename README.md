@@ -8,13 +8,14 @@ Turn Panono UPF captures into spherical panoramas on your Mac. Stitch your
 captures, straighten the horizon, choose the center of the image, and export
 a JPEG with 360° panorama metadata.
 
-[Panono Rescue](https://github.com/ilmojensankari/Panono-rescue) is the companion
-app for connecting to the camera and downloading its files. Stitcher works with
-files already on your Mac and does not need a camera connection.
+Stitcher works offline with UPF files already on your Mac. If your photos
+are still on the camera, use Panono Rescue to download them.
 
 ## Download and install
 
-Download the Universal DMG from [Releases](https://github.com/ilmojensankari/Panono-stitcher/releases),
+### Panono Stitcher for Mac
+
+Download the Universal DMG from the [latest Stitcher release](https://github.com/ilmojensankari/Panono-stitcher/releases/latest),
 open it, and drag **Panono Stitcher** to **Applications**. The ZIP contains the
 same app. Both support Apple silicon and Intel Macs running **macOS 14 Sonoma
 or later**.
@@ -22,6 +23,14 @@ or later**.
 This is the download and documentation repository for a closed-source app.
 Choose the DMG or app ZIP under **Assets**. GitHub's automatic **Source code**
 archives contain the documentation and artwork, not the application.
+
+### Panono Rescue
+
+- [Download the latest Panono Rescue for Mac](https://github.com/ilmojensankari/Panono-rescue/releases/latest).
+- [Join the Panono Rescue beta for iPhone and iPad on TestFlight](https://testflight.apple.com/join/M8fmXjeq).
+
+On iPhone or iPad, open **Library → Downloaded** in Rescue and tap
+**Share original** to send a UPF file to your Mac.
 
 ## Getting started
 
