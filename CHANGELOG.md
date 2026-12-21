@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.1.2 — 21 December 2026
+
+- GPU acceleration speeds up stitching and high-resolution exports on supported Macs.
+
 ## 1.1.1 — 19 December 2026
 
 - Improved stitching along ceiling panels, tile edges and grout lines.
