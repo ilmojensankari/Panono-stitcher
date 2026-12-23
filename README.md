@@ -4,9 +4,13 @@
 
 <sub>by ilmojensankari</sub>
 
-Turn Panono UPF captures into spherical panoramas on your Mac. Stitch your
-captures, straighten the horizon, choose the center of the image, and export
-a JPEG with 360° panorama metadata.
+The Panono is a 360° camera with **36 lenses**. Panono Stitcher turns its
+UPF files into spherical panoramas on your Mac. You can straighten the
+horizon, choose the center of the image, and export a JPEG with 360° panorama
+metadata.
+
+To stitch overlapping photos from a phone or another camera, use
+[Widefold](https://github.com/ilmojensankari/Widefold).
 
 Stitcher works offline with UPF files already on your Mac. If your photos
 are still on the camera, use Panono Rescue to download them.
